@@ -441,10 +441,7 @@ function showResults() {
 const quizContentMarkup = document.querySelector(".quiz-content").innerHTML;
 
 function goHome() {
-	quizScreen.classList.add("hidden");
-	homeScreen.classList.remove("hidden");
-
-	document.querySelector(".quiz-content").innerHTML = quizContentMarkup;
+  window.location.reload();
 }
 
 // Obsługa przycisków wyboru kontynentu
