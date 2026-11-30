@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>FlagoMistrz — nauka flag świata</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="app">
+    <!--<header class="topbar">
+      <a class="brand" href="#" id="homeLink" aria-label="Strona główna">
+        <span class="brand-mark">⚑</span><span>Flago<span class="accent">Mistrz</span></span>
+      </a>
+      <span class="top-note">Poznaj flagi świata</span>
+    </header>-->
+
+    <section id="homeScreen" class="screen home-screen">
+      <div class="hero">
+        <!--<div class="eyebrow">QUIZ GEOGRAFICZNY</div>-->
+        <h1>Wszystkie<br><span class="gradient-text">flagi świata</span></h1>
+        <p>Wybierz region i sprawdź swoją wiedzę. Wpisz nazwę kraju, aby przejść do następnej flagi.</p>
+      </div>
+      <div class="region-heading">
+        <h2>Wybierz zestaw</h2><span>6 zestawów</span>
+      </div>
+      <div class="region-grid">
+        <button class="region-card" data-region="europe"><span class="region-emoji">🌍</span><span
+            class="region-name">Europa</span><span class="region-count" id="count-europe"></span><span
+            class="card-arrow">↗</span></button>
+        <button class="region-card" data-region="asia"><span class="region-emoji">🌏</span><span
+            class="region-name">Azja</span><span class="region-count" id="count-asia"></span><span
+            class="card-arrow">↗</span></button>
+        <button class="region-card" data-region="africa"><span class="region-emoji">🌍</span><span
+            class="region-name">Afryka</span><span class="region-count" id="count-africa"></span><span
+            class="card-arrow">↗</span></button>
+        <button class="region-card" data-region="northAmerica"><span class="region-emoji">🌎</span><span
+            class="region-name">Ameryka Północna</span><span class="region-count" id="count-northAmerica"></span><span
+            class="card-arrow">↗</span></button>
+        <button class="region-card" data-region="southAmerica"><span class="region-emoji">🌎</span><span
+            class="region-name">Ameryka Południowa</span><span class="region-count" id="count-southAmerica"></span><span
+            class="card-arrow">↗</span></button>
+        <button class="region-card" data-region="oceania"><span class="region-emoji">🌊</span><span
+            class="region-name">Oceania</span><span class="region-count" id="count-oceania"></span><span
+            class="card-arrow">↗</span></button>
+      </div>
+      <button class="all-world-btn" data-region="world"><span>✦</span><span><strong>Cały świat</strong><small>Wszystkie
+            państwa w jednym zestawie</small></span><span class="button-arrow">→</span></button>
+      <!--<p class="home-footnote">Kolejność flag jest losowana na nowo przy każdym uruchomieniu zestawu.</p>-->
+    </section>
+
+    <section id="quizScreen" class="screen quiz-screen hidden">
+      <div class="quiz-top">
+        <button class="back-btn" id="backBtn">← <span>Wróć do wyboru</span></button>
+        <span class="quiz-region" id="quizRegion">Europa</span>
+      </div>
+      <div class="quiz-content">
+        <div class="progress-row"><span id="progressLabel">Flaga 1 z 44</span><span id="scoreLabel">Poprawne: 0</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="flag-card">
+          <div class="flag-caption">JAKI TO KRAJ?</div>
+          <div class="flag-frame">
+            <img id="flagImage" src="" alt="Flaga państwa" draggable="false">
+          </div>
+          <div class="flag-hint" id="flagHint">Wpisz nazwę państwa.</div>
+        </div>
+        <form id="answerForm" autocomplete="off">
+          <label for="answerInput">Twoja odpowiedź</label>
+          <div class="input-row">
+            <input id="answerInput" type="text" placeholder="Wpisz nazwę kraju…" spellcheck="false" autocapitalize="off"
+              required>
+            <button type="submit" id="checkBtn">Sprawdź <span>↗</span></button>
+          </div>
+          <div id="feedback" class="feedback" aria-live="polite"></div>
+        </form>
+        <div class="quiz-bottom"><span>Enter — zatwierdź odpowiedź</span><button id="skipBtn" type="button">Nie znam —
+            pokaż odpowiedź</button></div>
+      </div>
+    </section>
+
+  </main>
+</body>
+
+</html>
